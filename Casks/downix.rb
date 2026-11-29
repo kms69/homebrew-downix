@@ -1,6 +1,6 @@
 cask "downix" do
   version "1.0.7"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  sha256 "dded750c6fea57ec8f0614a34aab7edda75499f2ab1db8c2ea57ea14c8021464"
 
   url "https://github.com/kms69/Downix/releases/download/v#{version}/Downix-#{version}.dmg"
   name "Downix"
